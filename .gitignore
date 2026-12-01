@@ -1,0 +1,22 @@
+# dependencias
+node_modules/
+
+# build y cachés
+dist/
+.expo/
+web-build/
+*.tsbuildinfo
+
+# entorno local
+.env
+.env.*
+!.env.example
+
+# sistema y editor
+.DS_Store
+.vscode/
+.idea/
+
+# configuración de herramientas locales
+.claude/
+CLAUDE.md
