@@ -1,0 +1,1751 @@
+{
+  "fuente": "Gym Members Exercise Tracking (Kaggle)",
+  "porTipo": [
+    {
+      "tipo": "Strength",
+      "n": 258,
+      "fcProm": 144.3,
+      "minutos": 75.6,
+      "calorias": 911,
+      "trimp": 155
+    },
+    {
+      "tipo": "HIIT",
+      "n": 221,
+      "fcProm": 143.5,
+      "minutos": 77.2,
+      "calorias": 926,
+      "trimp": 153
+    },
+    {
+      "tipo": "Cardio",
+      "n": 255,
+      "fcProm": 143.9,
+      "minutos": 73.2,
+      "calorias": 885,
+      "trimp": 145
+    },
+    {
+      "tipo": "Yoga",
+      "n": 239,
+      "fcProm": 143.3,
+      "minutos": 75.8,
+      "calorias": 903,
+      "trimp": 145
+    }
+  ],
+  "porNivel": [
+    {
+      "nivel": 1,
+      "n": 376,
+      "frecuencia": 2.5,
+      "minutos": 60.6,
+      "trimp": 119,
+      "fcReposo": 62.3,
+      "fcProm": 142,
+      "fcMax": 181
+    },
+    {
+      "nivel": 2,
+      "n": 406,
+      "frecuencia": 3.5,
+      "minutos": 74.9,
+      "trimp": 153,
+      "fcReposo": 62.1,
+      "fcProm": 144,
+      "fcMax": 179
+    },
+    {
+      "nivel": 3,
+      "n": 191,
+      "frecuencia": 4.5,
+      "minutos": 105.5,
+      "trimp": 204,
+      "fcReposo": 62.4,
+      "fcProm": 143,
+      "fcMax": 182
+    }
+  ],
+  "histograma": [
+    {
+      "rango": "0–25",
+      "n": 0
+    },
+    {
+      "rango": "25–50",
+      "n": 48
+    },
+    {
+      "rango": "50–75",
+      "n": 134
+    },
+    {
+      "rango": "75–100",
+      "n": 148
+    },
+    {
+      "rango": "100–125",
+      "n": 123
+    },
+    {
+      "rango": "125–150",
+      "n": 127
+    },
+    {
+      "rango": "150–175",
+      "n": 92
+    },
+    {
+      "rango": "175–200",
+      "n": 74
+    },
+    {
+      "rango": "200–225",
+      "n": 52
+    },
+    {
+      "rango": "225–250",
+      "n": 58
+    },
+    {
+      "rango": "250–275",
+      "n": 34
+    }
+  ],
+  "calidad": {
+    "filas": 973,
+    "columnas": 15,
+    "nulos": 0,
+    "duplicados": 0,
+    "rangoFcPorTipo": 1,
+    "rangoTrimpPorTipo": 10,
+    "sinFechas": true
+  },
+  "dispersion": [
+    {
+      "minutos": 101,
+      "trimp": 248,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 35,
+      "trimp": 86,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 89,
+      "trimp": 337,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 65,
+      "trimp": 106,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 74,
+      "trimp": 164,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 68,
+      "trimp": 99,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 105,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 67,
+      "trimp": 71,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 75,
+      "trimp": 137,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 89,
+      "trimp": 136,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 76,
+      "trimp": 137,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 62,
+      "trimp": 140,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 76,
+      "trimp": 189,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 79,
+      "trimp": 315,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 87,
+      "trimp": 162,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 72,
+      "trimp": 160,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 74,
+      "trimp": 215,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 100,
+      "trimp": 177,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 49,
+      "trimp": 58,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 65,
+      "trimp": 188,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 62,
+      "trimp": 77,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 74,
+      "trimp": 77,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 119,
+      "trimp": 229,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 79,
+      "trimp": 346,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 64,
+      "trimp": 126,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 65,
+      "trimp": 84,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 71,
+      "trimp": 110,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 107,
+      "trimp": 162,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 68,
+      "trimp": 95,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 87,
+      "trimp": 343,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 116,
+      "trimp": 372,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 76,
+      "trimp": 199,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 77,
+      "trimp": 59,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 118,
+      "trimp": 476,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 72,
+      "trimp": 39,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 107,
+      "trimp": 196,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 83,
+      "trimp": 353,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 85,
+      "trimp": 79,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 61,
+      "trimp": 120,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 101,
+      "trimp": 189,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 73,
+      "trimp": 114,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 77,
+      "trimp": 74,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 31,
+      "trimp": 80,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 97,
+      "trimp": 359,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 115,
+      "trimp": 257,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 70,
+      "trimp": 79,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 74,
+      "trimp": 84,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 76,
+      "trimp": 242,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 58,
+      "trimp": 52,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 64,
+      "trimp": 174,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 88,
+      "trimp": 315,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 79,
+      "trimp": 324,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 74,
+      "trimp": 167,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 61,
+      "trimp": 118,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 82,
+      "trimp": 141,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 62,
+      "trimp": 134,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 76,
+      "trimp": 228,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 65,
+      "trimp": 86,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 88,
+      "trimp": 65,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 41,
+      "trimp": 37,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 50,
+      "trimp": 85,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 77,
+      "trimp": 143,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 112,
+      "trimp": 266,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 65,
+      "trimp": 64,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 74,
+      "trimp": 74,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 34,
+      "trimp": 61,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 71,
+      "trimp": 201,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 110,
+      "trimp": 401,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 107,
+      "trimp": 107,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 71,
+      "trimp": 107,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 88,
+      "trimp": 190,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 77,
+      "trimp": 320,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 253,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 71,
+      "trimp": 123,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 38,
+      "trimp": 36,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 108,
+      "trimp": 270,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 87,
+      "trimp": 169,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 86,
+      "trimp": 258,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 82,
+      "trimp": 77,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 96,
+      "trimp": 101,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 49,
+      "trimp": 77,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 85,
+      "trimp": 107,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 84,
+      "trimp": 69,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 56,
+      "trimp": 41,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 83,
+      "trimp": 269,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 79,
+      "trimp": 288,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 69,
+      "trimp": 72,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 58,
+      "trimp": 93,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 61,
+      "trimp": 56,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 91,
+      "trimp": 241,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 84,
+      "trimp": 138,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 67,
+      "trimp": 93,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 118,
+      "trimp": 145,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 48,
+      "trimp": 66,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 50,
+      "trimp": 112,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 107,
+      "trimp": 131,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 66,
+      "trimp": 131,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 218,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 84,
+      "trimp": 93,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 89,
+      "trimp": 188,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 46,
+      "trimp": 35,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 116,
+      "trimp": 221,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 68,
+      "trimp": 157,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 100,
+      "trimp": 168,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 49,
+      "trimp": 91,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 119,
+      "trimp": 96,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 82,
+      "trimp": 169,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 111,
+      "trimp": 118,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 127,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 85,
+      "trimp": 103,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 109,
+      "trimp": 203,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 58,
+      "trimp": 85,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 72,
+      "trimp": 150,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 86,
+      "trimp": 151,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 50,
+      "trimp": 72,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 199,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 119,
+      "trimp": 335,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 89,
+      "trimp": 195,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 40,
+      "trimp": 34,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 38,
+      "trimp": 73,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 82,
+      "trimp": 182,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 42,
+      "trimp": 40,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 68,
+      "trimp": 236,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 78,
+      "trimp": 220,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 71,
+      "trimp": 223,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 60,
+      "trimp": 92,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 75,
+      "trimp": 343,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 56,
+      "trimp": 51,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 82,
+      "trimp": 214,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 90,
+      "trimp": 202,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 79,
+      "trimp": 117,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 71,
+      "trimp": 75,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 91,
+      "trimp": 97,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 89,
+      "trimp": 132,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 72,
+      "trimp": 87,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 60,
+      "trimp": 48,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 84,
+      "trimp": 248,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 44,
+      "trimp": 78,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 43,
+      "trimp": 178,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 75,
+      "trimp": 269,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 81,
+      "trimp": 224,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 77,
+      "trimp": 162,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 91,
+      "trimp": 60,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 92,
+      "trimp": 337,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 56,
+      "trimp": 61,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 86,
+      "trimp": 144,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 108,
+      "trimp": 140,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 62,
+      "trimp": 117,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 73,
+      "trimp": 232,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 40,
+      "trimp": 48,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 41,
+      "trimp": 40,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 51,
+      "trimp": 69,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 81,
+      "trimp": 60,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 53,
+      "trimp": 71,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 203,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 79,
+      "trimp": 87,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 70,
+      "trimp": 146,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 79,
+      "trimp": 169,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 80,
+      "trimp": 251,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 52,
+      "trimp": 84,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 58,
+      "trimp": 73,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 80,
+      "trimp": 198,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 82,
+      "trimp": 180,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 64,
+      "trimp": 74,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 102,
+      "trimp": 109,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 40,
+      "trimp": 26,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 73,
+      "trimp": 108,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 65,
+      "trimp": 275,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 37,
+      "trimp": 56,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 86,
+      "trimp": 291,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 82,
+      "trimp": 91,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 119,
+      "trimp": 130,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 77,
+      "trimp": 262,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 56,
+      "trimp": 48,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 66,
+      "trimp": 302,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 54,
+      "trimp": 70,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 77,
+      "trimp": 196,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 82,
+      "trimp": 254,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 61,
+      "trimp": 95,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 88,
+      "trimp": 80,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 76,
+      "trimp": 121,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 66,
+      "trimp": 86,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 70,
+      "trimp": 166,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 82,
+      "trimp": 109,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 55,
+      "trimp": 139,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 84,
+      "trimp": 221,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 70,
+      "trimp": 179,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 82,
+      "trimp": 69,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 46,
+      "trimp": 101,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 79,
+      "trimp": 98,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 80,
+      "trimp": 200,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 87,
+      "trimp": 147,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 62,
+      "trimp": 193,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 76,
+      "trimp": 149,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 82,
+      "trimp": 91,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 83,
+      "trimp": 67,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 61,
+      "trimp": 112,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 106,
+      "trimp": 214,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 53,
+      "trimp": 59,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 64,
+      "trimp": 222,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 194,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 50,
+      "trimp": 58,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 62,
+      "trimp": 201,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 109,
+      "trimp": 233,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 75,
+      "trimp": 69,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 105,
+      "trimp": 115,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 84,
+      "trimp": 123,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 91,
+      "trimp": 72,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 53,
+      "trimp": 93,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 100,
+      "trimp": 435,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 102,
+      "trimp": 219,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 78,
+      "trimp": 82,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 69,
+      "trimp": 37,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 88,
+      "trimp": 108,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 65,
+      "trimp": 161,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 77,
+      "trimp": 171,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 76,
+      "trimp": 213,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 88,
+      "trimp": 133,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 78,
+      "trimp": 153,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 79,
+      "trimp": 183,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 70,
+      "trimp": 123,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 113,
+      "trimp": 151,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 90,
+      "trimp": 133,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 96,
+      "trimp": 131,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 85,
+      "trimp": 196,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 79,
+      "trimp": 65,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 54,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 83,
+      "trimp": 69,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 73,
+      "trimp": 141,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 88,
+      "trimp": 229,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 72,
+      "trimp": 132,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 68,
+      "trimp": 299,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 68,
+      "trimp": 47,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 67,
+      "trimp": 119,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 64,
+      "trimp": 62,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 48,
+      "trimp": 74,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 87,
+      "trimp": 68,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 108,
+      "trimp": 189,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 77,
+      "trimp": 196,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 32,
+      "trimp": 133,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 82,
+      "trimp": 156,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 82,
+      "trimp": 81,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 76,
+      "trimp": 204,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 34,
+      "trimp": 64,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 97,
+      "trimp": 70,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 106,
+      "trimp": 232,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 109,
+      "trimp": 243,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 58,
+      "trimp": 246,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 85,
+      "trimp": 142,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 87,
+      "trimp": 129,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 61,
+      "trimp": 48,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 91,
+      "trimp": 167,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 55,
+      "trimp": 86,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 91,
+      "trimp": 273,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 89,
+      "trimp": 92,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 50,
+      "trimp": 33,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 33,
+      "trimp": 48,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 77,
+      "trimp": 161,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 107,
+      "trimp": 158,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 103,
+      "trimp": 119,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 82,
+      "trimp": 127,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 77,
+      "trimp": 275,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 80,
+      "trimp": 327,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 61,
+      "trimp": 62,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 43,
+      "trimp": 35,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 55,
+      "trimp": 92,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 85,
+      "trimp": 213,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 106,
+      "trimp": 247,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 85,
+      "trimp": 202,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 83,
+      "trimp": 144,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 100,
+      "trimp": 111,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 68,
+      "trimp": 163,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 85,
+      "trimp": 144,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 107,
+      "trimp": 164,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 71,
+      "trimp": 107,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 44,
+      "trimp": 57,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 81,
+      "trimp": 153,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 106,
+      "trimp": 127,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 63,
+      "trimp": 158,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 59,
+      "trimp": 173,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 106,
+      "trimp": 190,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 44,
+      "trimp": 49,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 60,
+      "trimp": 87,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 43,
+      "trimp": 65,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 69,
+      "trimp": 212,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 66,
+      "trimp": 141,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 62,
+      "trimp": 94,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 81,
+      "trimp": 92,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 116,
+      "trimp": 127,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 49,
+      "trimp": 126,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 112,
+      "trimp": 126,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 62,
+      "trimp": 82,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 95,
+      "trimp": 248,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 99,
+      "trimp": 219,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 62,
+      "trimp": 92,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 95,
+      "trimp": 167,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 46,
+      "trimp": 74,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 79,
+      "trimp": 228,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 69,
+      "trimp": 141,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 98,
+      "trimp": 414,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 40,
+      "trimp": 61,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 83,
+      "trimp": 107,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 113,
+      "trimp": 147,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 79,
+      "trimp": 73,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 46,
+      "trimp": 202,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 63,
+      "trimp": 50,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 68,
+      "trimp": 93,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 79,
+      "trimp": 194,
+      "tipo": "Yoga"
+    },
+    {
+      "minutos": 56,
+      "trimp": 58,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 79,
+      "trimp": 177,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 118,
+      "trimp": 527,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 46,
+      "trimp": 60,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 62,
+      "trimp": 126,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 34,
+      "trimp": 53,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 106,
+      "trimp": 136,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 61,
+      "trimp": 51,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 115,
+      "trimp": 101,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 68,
+      "trimp": 72,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 118,
+      "trimp": 125,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 110,
+      "trimp": 159,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 70,
+      "trimp": 146,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 83,
+      "trimp": 227,
+      "tipo": "Cardio"
+    },
+    {
+      "minutos": 112,
+      "trimp": 174,
+      "tipo": "HIIT"
+    },
+    {
+      "minutos": 83,
+      "trimp": 237,
+      "tipo": "Strength"
+    },
+    {
+      "minutos": 45,
+      "trimp": 107,
+      "tipo": "Strength"
+    }
+  ]
+}
